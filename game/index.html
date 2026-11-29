@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #141a33;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #efeaf7;
+  }
+  #wheel {
+    display: block;
+    width: 960px;
+    max-width: 96vw;
+    height: auto;
+    border-radius: 18px;
+    cursor: grab;
+    touch-action: none;
+  }
+  #wheel:active { cursor: grabbing; }
+  p.hint {
+    margin: 14px 0 0;
+    font-size: 14px;
+    color: #b9b2d6;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<canvas id="wheel" width="960" height="600"></canvas>
+<p class="hint">Drag a ring to turn it &middot; arrow keys nudge &middot; R begins again &middot; no score, no timer, no fail state</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
